@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #faf9f7;
+    color: #111827;
+  }
+
+  html.dark {
+    background-color: #0e1116;
+    color: #f3f4f6;
+  }
+
+  body {
+    @apply bg-[#FAF9F7] text-[#111827] antialiased transition-colors duration-200 dark:bg-[#0E1116] dark:text-[#F3F4F6];
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-serif tracking-tight;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "source": "Постановление Правительства Кыргызской Республики №111",
+    "description": "Месячные нормы потребления основных продуктов питания (продовольственная корзина)",
+    "period": "monthly"
+  },
+  "items": [
+    {
+      "id": "bread_products",
+      "name": "Хлебные продукты",
+      "monthly_norm": 9.61,
+      "unit": "кг"
+    },
+    {
+      "id": "potatoes",
+      "name": "Картофель",
+      "monthly_norm": 8.21,
+      "unit": "кг"
+    },
+    {
+      "id": "vegetables",
+      "name": "Овощи",
+      "monthly_norm": 9.52,
+      "unit": "кг"
+    },
+    {
+      "id": "fruits",
+      "name": "Фрукты",
+      "monthly_norm": 10.31,
+      "unit": "кг"
+    },
+    {
+      "id": "sugar",
+      "name": "Сахар",
+      "monthly_norm": 2.13,
+      "unit": "кг"
+    },
+    {
+      "id": "vegetable_oil",
+      "name": "Масло растительное",
+      "monthly_norm": 0.76,
+      "unit": "л"
+    },
+    {
+      "id": "meat",
+      "name": "Мясо",
+      "monthly_norm": 5.11,
+      "unit": "кг"
+    },
+    {
+      "id": "fish",
+      "name": "Рыба",
+      "monthly_norm": 0.76,
+      "unit": "кг"
+    },
+    {
+      "id": "milk",
+      "name": "Молоко",
+      "monthly_norm": 16.67,
+      "unit": "л"
+    },
+    {
+      "id": "eggs",
+      "name": "Яйца",
+      "monthly_norm": 15.21,
+      "unit": "шт"
+    }
+  ]
+}

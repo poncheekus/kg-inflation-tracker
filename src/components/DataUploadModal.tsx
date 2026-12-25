@@ -23,6 +23,10 @@ export default function DataUploadModal() {
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<UploadResult | null>(null);
 
+  if (process.env.NODE_ENV === "production") {
+    return null;
+  }
+
   const uploadFile = useCallback(
     async (file: File) => {
       setError(null);

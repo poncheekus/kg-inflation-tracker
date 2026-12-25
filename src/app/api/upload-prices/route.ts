@@ -27,6 +27,13 @@ function findPythonExecutable(): string {
 }
 
 export async function POST(req: NextRequest) {
+  if (process.env.NODE_ENV === "production") {
+    return NextResponse.json(
+      { error: "Загрузка файлов отключена в production-окружении." },
+      { status: 403 }
+    );
+  }
+
   try {
     const formData = await req.formData();
     const file = formData.get("file");

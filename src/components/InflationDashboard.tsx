@@ -297,8 +297,8 @@ export default function InflationDashboard({ weights, latestPrices, history }: P
               </select>
             </div>
 
-            {/* Загрузка официального Excel/CSV */}
-            <DataUploadModal />
+            {/* Загрузка официального Excel/CSV (только вне production) */}
+            {process.env.NODE_ENV !== "production" && <DataUploadModal />}
 
             {/* Переключатель темы на десктопе */}
             <button
